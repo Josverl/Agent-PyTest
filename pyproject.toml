@@ -5,6 +5,11 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
- "microsoft-agents-copilotstudio-client","pytest"
+ "pytest",
+ "python-dotenv",
+ "msal",
+ "aiohttp",
+ "microsoft-agents-copilotstudio-client",
+ "microsoft-agents-activity"
 
 ]

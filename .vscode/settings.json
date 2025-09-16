@@ -1,0 +1,30 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.activeBackground": "#36ca74",
+        "activityBar.background": "#36ca74",
+        "activityBar.foreground": "#15202b",
+        "activityBar.inactiveForeground": "#15202b99",
+        "activityBarBadge.background": "#854ed0",
+        "activityBarBadge.foreground": "#e7e7e7",
+        "commandCenter.border": "#e7e7e799",
+        "editorGroup.border": "#36ca74",
+        "panel.border": "#36ca74",
+        "sash.hoverBorder": "#36ca74",
+        "statusBar.background": "#2ba25d",
+        "statusBar.foreground": "#e7e7e7",
+        "statusBarItem.hoverBackground": "#36ca74",
+        "statusBarItem.remoteBackground": "#2ba25d",
+        "statusBarItem.remoteForeground": "#e7e7e7",
+        "tab.activeBorder": "#36ca74",
+        "titleBar.activeBackground": "#2ba25d",
+        "titleBar.activeForeground": "#e7e7e7",
+        "titleBar.inactiveBackground": "#2ba25d99",
+        "titleBar.inactiveForeground": "#e7e7e799"
+    },
+    "peacock.color": "#2ba25d",
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}
